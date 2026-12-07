@@ -21,7 +21,7 @@
 
   <header class="container">
 
-    <h1>GCSS Framework</h1>
+    <h1>GCSS Framework - Updated on Mint</h1>
 
     <p>
       Graham Whiz Bang CSS Framework
